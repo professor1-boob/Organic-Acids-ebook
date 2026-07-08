@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الأحماض العضوية في تغذية الدواجن — Organic Acids in Poultry Nutrition</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Traditional Arabic','Scheherazade New','Times New Roman',serif;line-height:1.8;background:#f5f7fa;color:#222;padding:0}
+.cover{background:linear-gradient(135deg,#1a3a5c 0%,#2a5a8c 50%,#3a7aac 100%);color:white;padding:60px 20px;text-align:center;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.cover h1{font-size:48px;margin-bottom:10px;border:none;text-shadow:0 2px 8px rgba(0,0,0,0.3)}
+.cover h2{font-size:28px;color:#dbeafe;font-weight:normal;margin-bottom:30px}
+.cover .sub{font-size:18px;color:#bfdbfe;margin-top:10px}
+.cover .meta{margin-top:40px;font-size:16px;color:#93c5fd}
+.container{max-width:1100px;margin:auto;padding:20px}
+.toc{background:white;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,0.08);padding:30px;margin:20px 0}
+.toc h2{color:#1a3a5c;border-bottom:3px solid #1a3a5c;padding-bottom:10px;font-size:28px;margin-bottom:20px}
+.toc-section{margin-bottom:20px}
+.toc-section h3{color:#2a5a8c;font-size:20px;margin-bottom:10px;padding:8px 12px;background:#e8f0fe;border-right:4px solid #2a5a8c}
+.toc-item{display:flex;align-items:center;padding:6px 12px;border-bottom:1px solid #f0f0f0;transition:background 0.2s}
+.toc-item:hover{background:#f0f4f8}
+.toc-num{min-width:60px;font-weight:bold;color:#1a3a5c;font-size:14px}
+.toc-title{flex:1;text-decoration:none;color:#2563eb;font-size:16px}
+.toc-title:hover{text-decoration:underline}
+.toc-pages{color:#6b7280;font-size:12px;min-width:60px;text-align:left}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin:20px 0}
+.feature-card{background:white;border-radius:12px;padding:25px;box-shadow:0 2px 8px rgba(0,0,0,0.06);text-align:center;transition:transform 0.2s}
+.feature-card:hover{transform:translateY(-3px)}
+.feature-card .icon{font-size:36px;margin-bottom:10px}
+.feature-card h3{color:#1a3a5c;font-size:18px}
+.search-box{margin:20px 0;display:flex;gap:10px}
+.search-box input{flex:1;padding:12px 20px;border:2px solid #d1d5db;border-radius:8px;font-size:16px;font-family:inherit}
+.search-box button{padding:12px 24px;background:#1a3a5c;color:white;border:none;border-radius:8px;cursor:pointer;font-size:16px}
+.search-box button:hover{background:#2a5a8c}
+.subject-index{background:white;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,0.08);padding:30px;margin:20px 0}
+.subject-index h2{color:#1a3a5c;border-bottom:3px solid #1a3a5c;padding-bottom:10px;font-size:28px;margin-bottom:20px}
+.index-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.index-item{padding:4px 8px}
+.index-item a{color:#2563eb;text-decoration:none;font-size:14px}
+.index-item a:hover{text-decoration:underline}
+.index-letter{font-weight:bold;color:#1a3a5c;font-size:18px;margin-top:15px;margin-bottom:5px;border-bottom:1px solid #e5e7eb;padding-bottom:5px}
+.ref-list{background:white;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,0.08);padding:30px;margin:20px 0}
+.ref-list h2{color:#1a3a5c;border-bottom:3px solid #1a3a5c;padding-bottom:10px;font-size:28px;margin-bottom:20px}
+.ref-list table{width:100%;border-collapse:collapse}
+.ref-list th,.ref-list td{border:1px solid #e5e7eb;padding:8px 12px;text-align:right}
+.ref-list th{background:#1a3a5c;color:white}
+.ref-list tr:nth-child(even){background:#f9fafb}
+.ref-list a{color:#2563eb;text-decoration:none}
+.ref-list a:hover{text-decoration:underline}
+.ref-list tr{cursor:pointer;transition:background 0.2s}
+.ref-list tr:hover{background:#dbeafe!important}
+.ref-list tr:active{background:#bfdbfe!important}
+footer{background:#1a3a5c;color:white;text-align:center;padding:30px;margin-top:40px}
+footer a{color:#93c5fd}
+.nav-bar{position:sticky;top:0;background:#1a3a5c;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,0.2)}
+.nav-bar a{color:white;text-decoration:none;padding:6px 12px;font-size:14px}
+.nav-bar a:hover{background:#2a5a8c;border-radius:4px}
+@media print{.cover{min-height:auto;padding:40px 20px}.toc,.features-grid{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<div class="cover" style="background:linear-gradient(135deg,#1a3a5c 0%,#2a5a8c 50%,#3a7aac 100%);color:white;padding:40px 20px;text-align:center;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center">
+<img src="cover.png" alt="غلاف الكتاب" style="max-width:320px;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,0.4);margin-bottom:30px;border:3px solid rgba(255,255,255,0.3)">
+<h1 style="font-size:48px;margin-bottom:10px;border:none;text-shadow:0 2px 8px rgba(0,0,0,0.3)">الأحماض العضوية في تغذية الدواجن</h1>
+<h2 style="font-size:28px;color:#dbeafe;font-weight:normal;margin-bottom:30px">Organic Acids in Poultry Nutrition</h2>
+<div class="sub" style="font-size:18px;color:#bfdbfe;margin-top:10px">كتاب علمي مرجعي شامل — 31 فصلاً — 83 صفحة — 83 صفحة — 97 صفحة</div>
+<div class="meta" style="margin-top:40px;font-size:16px;color:#93c5fd">
+<p>تأليف: أ.د. كمال النجمي</p>
+<p>الطبعة الأولى 2025-2026</p>
+<p>ELNAGMY MASTER SCIENTIFIC BOOK ENGINE v1.0</p>
+</div>
+</div>
+
+<!-- Author Bio Section -->
+<div class="toc" id="author" style="background:linear-gradient(135deg,#f0f4f8,#ffffff);border-right:6px solid #1a3a5c;margin-top:0">
+<div style="display:flex;align-items:flex-start;gap:30px;flex-wrap:wrap">
+<div style="flex:0 0 180px;text-align:center">
+<img src="logo.jpeg" alt="ELNAGMY Consulting Office" style="width:160px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.15)">
+</div>
+<div style="flex:1;min-width:250px">
+<h2 style="color:#1a3a5c;border-bottom:3px solid #1a3a5c;padding-bottom:10px;font-size:28px;margin-bottom:15px">المؤلف في سطور</h2>
+<h3 style="color:#2a5a8c;font-size:24px;margin-bottom:5px">أ.د. كمال النجمي</h3>
+<p style="font-size:18px;color:#4b5563;margin-bottom:15px">أستاذ واستشاري التغذية والإضافات الغذائية</p>
+
+<h4 style="color:#1a3a5c;margin-top:15px;margin-bottom:8px">المؤهلات العلمية</h4>
+<ul style="margin-right:20px">
+<li>دكتوراه في تغذية الدواجن – جامعة القاهرة</li>
+<li>ماجستير في تغذية الدواجن – جامعة القاهرة</li>
+</ul>
+
+<h4 style="color:#1a3a5c;margin-top:15px;margin-bottom:8px">الدرجة العلمية والوظيفة الحالية</h4>
+<ul style="margin-right:20px">
+<li>أستاذ واستشاري التغذية والإضافات الغذائية</li>
+<li>معهد بحوث الإنتاج الحيواني (APRI) – مصر</li>
+<li>أستاذ (رئيس بحوث) منذ عام 2003</li>
+</ul>
+
+<h4 style="color:#1a3a5c;margin-top:15px;margin-bottom:8px">الخبرات البحثية والتطبيقية</h4>
+<ul style="margin-right:20px">
+<li>تنفيذ عدد من الأبحاث التطبيقية في مجالات تحسين كفاءة أعلاف الدواجن، وتطوير البدائل الحيوية، وتعزيز الإنتاج المستدام.</li>
+<li>تقديم استشارات علمية وفنية لمزارع الدواجن التجارية حول استراتيجيات التغذية وتحسين الأداء الإنتاجي.</li>
+</ul>
+
+<h4 style="color:#1a3a5c;margin-top:15px;margin-bottom:8px">المناصب السابقة</h4>
+<ul style="margin-right:20px">
+<li>رئيس قسم بحوث تغذية الدواجن – معهد بحوث الإنتاج الحيواني</li>
+</ul>
+
+<h4 style="color:#1a3a5c;margin-top:15px;margin-bottom:8px">الاستشارات المهنية</h4>
+<ul style="margin-right:20px">
+<li>مستشار لعدد من الشركات الكبرى بمصر والخارج في مجال تغذية الدواجن والإضافات الغذائية.</li>
+<li>تقديم الدعم الفني في مجالات الامتثال للوائح التنظيمية، واستراتيجيات تقليل استخدام المضادات الحيوية، وتطوير حلول تغذوية فعّالة من حيث التكلفة وتحسين الأداء الإنتاجي.</li>
+</ul>
+
+<h4 style="color:#1a3a5c;margin-top:15px;margin-bottom:8px">تواصل مع المؤلف</h4>
+<div style="background:#1a3a5c;color:white;padding:15px;border-radius:8px;display:inline-block">
+📧 Drelnagmy@gmail.com &nbsp;|&nbsp; 
+▶ <a href="https://youtube.com/@ElnagmyConsultingOffice" target="_blank" style="color:#93c5fd">YouTube: Elnagmy Consulting Office</a> &nbsp;|&nbsp; 
+f <a href="https://facebook.com/drelnagmy" target="_blank" style="color:#93c5fd">Facebook: @drelnagmy</a>
+</div>
+</div>
+</div>
+</div>
+
+<div class="nav-bar" id="navbar">
+<span style="color:white;font-weight:bold">📖 الأحماض العضوية في تغذية الدواجن</span>
+<span>
+<a href="#toc">الفهرس</a>
+<a href="#subjects">المواضيع</a>
+<a href="#tables">الجداول</a>
+<a href="#refs">المراجع</a>
+<a href="#abbrev">المصطلحات</a>
+</span>
+</div>
+
+<div class="container">
+
+<!-- Search -->
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="ابحث في الكتاب (مثال: butyrate، Salmonella، جرعة)..." oninput="searchBook()">
+<button onclick="searchBook()">بحث</button>
+</div>
+<div id="searchResults"></div>
+
+<!-- Table of Contents -->
+<div class="toc" id="toc">
+<h2>📑 جدول المحتويات — Table of Contents</h2>
+
+<div class="toc-section">
+<h3>🟦 القسم الأول: الأسس النظرية والعلمية (الفصول 1-9)</h3>
+<div class="toc-item"><span class="toc-num">الفصل 1</span><a class="toc-title" href="الفصل_الأول_مقدمة.html">مقدمة عامة عن الأحماض العضوية</a><span class="toc-pages">ص 1</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 2</span><a class="toc-title" href="الفصل_الثاني_كيمياء_الأحماض_العضوية.html">كيمياء الأحماض العضوية</a><span class="toc-pages">ص 6</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 3</span><a class="toc-title" href="الفصل_الثالث_تصنيف_الأحماض_العضوية.html">تصنيف الأحماض العضوية</a><span class="toc-pages">ص 9</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 4</span><a class="toc-title" href="الفصل_الرابع_آلية_العمل.html">آلية عمل الأحماض العضوية</a><span class="toc-pages">ص 12</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 5</span><a class="toc-title" href="الفصل_الخامس_pH.html">تأثير الأحماض العضوية على pH القناة الهضمية</a><span class="toc-pages">ص 15</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 6</span><a class="toc-title" href="الفصل_السادس_الميكروبيوم.html">تأثير الأحماض العضوية على الميكروبيوم المعوي</a><span class="toc-pages">ص 18</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 7</span><a class="toc-title" href="الفصل_السابع_صحة_الأمعاء.html">الأحماض العضوية وصحة الأمعاء</a><span class="toc-pages">ص 20</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 8</span><a class="toc-title" href="الفصل_الثامن_المناعة.html">الأحماض العضوية والمناعة في الدواجن</a><span class="toc-pages">ص 22</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 9</span><a class="toc-title" href="الفصل_التاسع_أيض_وامتصاص.html">أيض الأحماض العضوية وامتصاصها</a><span class="toc-pages">ص 24</span></div>
+</div>
+
+<div class="toc-section">
+<h3>🟩 القسم الثاني: بطاقات الأحماض الفردية (الفصول 10-20)</h3>
+<div class="toc-item"><span class="toc-num">الفصل 10</span><a class="toc-title" href="الفصل_العاشر_حمض_الفورميك.html">حمض الفورميك — Formic Acid (E236)</a><span class="toc-pages">ص 28</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 11</span><a class="toc-title" href="الفصل_الحادي_عشر_حمض_الخليك.html">حمض الخليك — Acetic Acid (E260)</a><span class="toc-pages">ص 31</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 12</span><a class="toc-title" href="الفصل_الثاني_عشر_حمض_البروبيونيك.html">حمض البروبيونيك — Propionic Acid (E280)</a><span class="toc-pages">ص 34</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 13</span><a class="toc-title" href="الفصل_الثالث_عشر_حمض_الزبدة.html">حمض الزبدة — Butyric Acid</a><span class="toc-pages">ص 37</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 14</span><a class="toc-title" href="الفصل_الرابع_عشر_حمض_اللاكتيك.html">حمض اللاكتيك — Lactic Acid (E270)</a><span class="toc-pages">ص 40</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 15</span><a class="toc-title" href="الفصل_الخامس_عشر_حمض_الستريك.html">حمض الستريك — Citric Acid (E330)</a><span class="toc-pages">ص 43</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 16</span><a class="toc-title" href="الفصل_السادس_عشر_حمض_البنزويك.html">حمض البنزويك — Benzoic Acid (E210)</a><span class="toc-pages">ص 46</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 17</span><a class="toc-title" href="الفصل_السابع_عشر_حمض_الفوماريك.html">حمض الفوماريك — Fumaric Acid (E297)</a><span class="toc-pages">ص 48</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 18</span><a class="toc-title" href="الفصل_الثامن_عشر_حمض_الماليك.html">حمض الماليك — Malic Acid (E296)</a><span class="toc-pages">ص 50</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 19</span><a class="toc-title" href="الفصل_التاسع_عشر_حمض_السوربيك.html">حمض السوربيك — Sorbic Acid (E200)</a><span class="toc-pages">ص 52</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 20</span><a class="toc-title" href="الفصل_العشرون_MCFAs.html">الأحماض الدهنية متوسطة السلسلة — MCFAs</a><span class="toc-pages">ص 54</span></div>
+</div>
+
+<div class="toc-section">
+<h3>🟧 القسم الثالث: التطبيقات الإنتاجية والرقابية (الفصول 21-30)</h3>
+<div class="toc-item"><span class="toc-num">الفصل 21</span><a class="toc-title" href="الفصل_الحادي_والعشرون_تطبيقات_فروج_اللحم.html">تطبيقات الأحماض العضوية في فروج اللحم</a><span class="toc-pages">ص 57</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 22</span><a class="toc-title" href="الفصل_الثاني_والعشرون_تطبيقات_الدجاج_البياض.html">تطبيقات الأحماض العضوية في الدجاج البياض</a><span class="toc-pages">ص 59</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 23</span><a class="toc-title" href="الفصل_الثالث_والعشرون_تطبيقات_الرومي_وغيرها.html">تطبيقات الأحماض العضوية في الرومي والبط والسمان</a><span class="toc-pages">ص 61</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 24</span><a class="toc-title" href="الفصل_الرابع_والعشرون_مكافحة_السالمونيلا.html">المكافحة الحيوية للسالمونيلا</a><span class="toc-pages">ص 63</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 25</span><a class="toc-title" href="الفصل_الخامس_والعشرون_مكافحة_كامبيلوباكتر.html">المكافحة الحيوية للكامبيلوباكتر</a><span class="toc-pages">ص 65</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 26</span><a class="toc-title" href="الفصل_السادس_والعشرون_مكافحة_كلوستريديوم.html">مكافحة كلوستريديوم والتهاب الأمعاء النخري</a><span class="toc-pages">ص 67</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 27</span><a class="toc-title" href="الفصل_السابع_والعشرون_الأحماض_المغلفة.html">الأحماض العضوية المغلفة</a><span class="toc-pages">ص 69</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 28</span><a class="toc-title" href="الفصل_الثامن_والعشرون_التداخل_مع_الإضافات.html">التداخل مع الإضافات العلفية الأخرى</a><span class="toc-pages">ص 71</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 29</span><a class="toc-title" href="الفصل_التاسع_والعشرون_التشريعات_الأوروبية.html">التشريعات والرقابة على الأحماض العضوية</a><span class="toc-pages">ص 73</span></div>
+<div class="toc-item"><span class="toc-num">الفصل 30</span><a class="toc-title" href="الفصل_الثلاثون_التوجهات_المستقبلية.html">التوجهات المستقبلية والابتكارات</a><span class="toc-pages">ص 77</span></div>
+</div>
+
+<div class="toc-section">
+<h3>🟪 القسم الرابع: التطبيقات في أنواع أخرى (الفصل 31)</h3>
+<div class="toc-item"><span class="toc-num">الفصل 31</span><a class="toc-title" href="الفصل_الحادي_والثلاثون_الأحماض_العضوية_في_تغذية_المجترات.html">الأحماض العضوية في تغذية المجترات</a><span class="toc-pages">ص 79</span></div>
+</div>
+</div>
+
+<!-- Subject Index -->
+<div class="subject-index" id="subjects">
+<h2>🔍 فهرس المواضيع — Subject Index</h2>
+<div class="index-grid" id="indexGrid"></div>
+</div>
+
+<!-- Tables Index -->
+<div class="ref-list" id="tables">
+<h2>📊 فهرس الجداول — List of Tables</h2>
+<table id="tables-index-table">
+<tr><th>رقم الجدول</th><th>العنوان</th><th>الفصل</th><th>الصفحة</th></tr>
+<tr><td>جدول 5.1</td><td>قيم pKa للأحماض العضوية وتأثيرها على pH القناة الهضمية</td><td><a href="الفصل_الخامس_pH.html">5</a></td><td>ص 15</td></tr>
+<tr><td>جدول 6.1</td><td>تأثير الأحماض العضوية على أعداد Lactobacillus وE. coli في الأعور</td><td><a href="الفصل_السادس_الميكروبيوم.html">6</a></td><td>ص 18</td></tr>
+<tr><td>جدول 9.1</td><td>SCFAs: طول السلسلة، pKa، موقع الامتصاص، سرعة الامتصاص</td><td><a href="الفصل_التاسع_أيض_وامتصاص.html">9</a></td><td>ص 24</td></tr>
+<tr><td>جدول 9.2</td><td>العوامل المؤثرة على الامتصاص والأيض</td><td><a href="الفصل_التاسع_أيض_وامتصاص.html">9</a></td><td>ص 24</td></tr>
+<tr><td>جدول 10.1</td><td>البنية الكيميائية والخصائص لحمض الفورميك</td><td><a href="الفصل_العاشر_حمض_الفورميك.html">10</a></td><td>ص 28</td></tr>
+<tr><td>جدول 10.2</td><td>MIC لحمض الفورميك ضد مسببات الأمراض</td><td><a href="الفصل_العاشر_حمض_الفورميك.html">10</a></td><td>ص 28</td></tr>
+<tr><td>جدول 10.3</td><td>تأثير جرعات حمض الفورميك على الأداء الإنتاجي</td><td><a href="الفصل_العاشر_حمض_الفورميك.html">10</a></td><td>ص 28</td></tr>
+<tr><td>جدول 11.1</td><td>البنية الكيميائية والخصائص لحمض الخليك</td><td><a href="الفصل_الحادي_عشر_حمض_الخليك.html">11</a></td><td>ص 31</td></tr>
+<tr><td>جدول 11.2</td><td>MIC لحمض الخليك ضد مسببات الأمراض</td><td><a href="الفصل_الحادي_عشر_حمض_الخليك.html">11</a></td><td>ص 31</td></tr>
+<tr><td>جدول 12.1</td><td>البنية الكيميائية والخصائص لحمض البروبيونيك</td><td><a href="الفصل_الثاني_عشر_حمض_البروبيونيك.html">12</a></td><td>ص 34</td></tr>
+<tr><td>جدول 12.2</td><td>MIC لحمض البروبيونيك ضد العفن ومسببات الأمراض</td><td><a href="الفصل_الثاني_عشر_حمض_البروبيونيك.html">12</a></td><td>ص 34</td></tr>
+<tr><td>جدول 13.1</td><td>البنية الكيميائية والخصائص لحمض الزبدة</td><td><a href="الفصل_الثالث_عشر_حمض_الزبدة.html">13</a></td><td>ص 37</td></tr>
+<tr><td>جدول 13.2</td><td>تأثير butyrate على الخلايا المناعية</td><td><a href="الفصل_الثالث_عشر_حمض_الزبدة.html">13</a></td><td>ص 37</td></tr>
+<tr><td>جدول 13.3</td><td>تأثير أشكال البوتيرات المختلفة على الأداء الإنتاجي</td><td><a href="الفصل_الثالث_عشر_حمض_الزبدة.html">13</a></td><td>ص 37</td></tr>
+<tr><td>جدول 14.1</td><td>البنية الكيميائية والخصائص لحمض اللاكتيك</td><td><a href="الفصل_الرابع_عشر_حمض_اللاكتيك.html">14</a></td><td>ص 40</td></tr>
+<tr><td>جدول 14.2</td><td>MIC لحمض اللاكتيك ضد مسببات الأمراض</td><td><a href="الفصل_الرابع_عشر_حمض_اللاكتيك.html">14</a></td><td>ص 40</td></tr>
+<tr><td>جدول 15.1</td><td>خصائص حمض الستريك</td><td><a href="الفصل_الخامس_عشر_حمض_الستريك.html">15</a></td><td>ص 43</td></tr>
+<tr><td>جدول 15.2</td><td>تأثير جرعات حمض الستريك على الأداء الإنتاجي</td><td><a href="الفصل_الخامس_عشر_حمض_الستريك.html">15</a></td><td>ص 43</td></tr>
+<tr><td>جدول 20.1</td><td>خصائص MCFAs (كابرويك، كابريليك، كابريك، لوريك)</td><td><a href="الفصل_العشرون_MCFAs.html">20</a></td><td>ص 68</td></tr>
+<tr><td>جدول 20.2</td><td>MIC لـ MCFAs ضد مسببات الأمراض</td><td><a href="الفصل_العشرون_MCFAs.html">20</a></td><td>ص 54</td></tr>
+<tr><td>جدول 21.1</td><td>استراتيجيات الإضافة حسب العمر للفروج</td><td><a href="الفصل_الحادي_والعشرون_تطبيقات_فروج_اللحم.html">21</a></td><td>ص 57</td></tr>
+<tr><td>جدول 22.1</td><td>استراتيجيات الإضافة حسب العمر للبياض</td><td><a href="الفصل_الثاني_والعشرون_تطبيقات_الدجاج_البياض.html">22</a></td><td>ص 59</td></tr>
+<tr><td>جدول 27.1</td><td>أنواع التغليف المختلفة للأحماض العضوية</td><td><a href="الفصل_السابع_والعشرون_الأحماض_المغلفة.html">27</a></td><td>ص 69</td></tr>
+<tr><td>جدول 28.1</td><td>تفاعلات الأحماض العضوية مع الإضافات العلفية الأخرى</td><td><a href="الفصل_الثامن_والعشرون_التداخل_مع_الإضافات.html">28</a></td><td>ص 71</td></tr>
+<tr><td>جدول 29.1</td><td>الأطر التنظيمية الرئيسية للدواجن</td><td><a href="الفصل_التاسع_والعشرون_التشريعات_الأوروبية.html">29</a></td><td>ص 73</td></tr>
+<tr><td>جدول 29.2</td><td>أرقام E للحمض العضوية وأملاحها</td><td><a href="الفصل_التاسع_والعشرون_التشريعات_الأوروبية.html">29</a></td><td>ص 73</td></tr>
+<tr><td>جدول 30.1</td><td>التحديات المستقبلية والحلول المقترحة</td><td><a href="الفصل_الثلاثون_التوجهات_المستقبلية.html">30</a></td><td>ص 77</td></tr>
+</table>
+</div>
+
+<!-- Abbreviations -->
+<div class="subject-index" id="abbrev">
+<h2>📝 قائمة الاختصارات والمصطلحات — Abbreviations</h2>
+<div class="index-grid">
+<div class="index-item"><strong>AGP</strong> — مضاد حيوي محفز للنمو (Antibiotic Growth Promoter)</div>
+<div class="index-item"><strong>AMPK</strong> — كيناز منشط بـ AMP (AMP-Activated Protein Kinase)</div>
+<div class="index-item"><strong>BWG</strong> — زيادة وزن الجسم (Body Weight Gain)</div>
+<div class="index-item"><strong>C. perfringens</strong> — كلوستريديوم بيرفرينجنز (Clostridium perfringens)</div>
+<div class="index-item"><strong>CD</strong> — عمق الخبايا (Crypt Depth)</div>
+<div class="index-item"><strong>CP</strong> — بروتين خام (Crude Protein)</div>
+<div class="index-item"><strong>DOI</strong> — معرف رقمي للمنشور (Digital Object Identifier)</div>
+<div class="index-item"><strong>EFSA</strong> — الهيئة الأوروبية لسلامة الأغذية</div>
+<div class="index-item"><strong>FA</strong> — حمض الفورميك (Formic Acid)</div>
+<div class="index-item"><strong>FCR</strong> — معامل التحويل الغذائي (Feed Conversion Ratio)</div>
+<div class="index-item"><strong>FDA</strong> — هيئة الغذاء والدواء الأمريكية</div>
+<div class="index-item"><strong>GALT</strong> — نسيج لمفاوي مرتبط بالأمعاء</div>
+<div class="index-item"><strong>GPCR</strong> — مستقبل مقترن بالبروتين G (G Protein-Coupled Receptor)</div>
+<div class="index-item"><strong>GPR41/43</strong> — مستقبلات SCFAs (Free Fatty Acid Receptors)</div>
+<div class="index-item"><strong>GSH-Px</strong> — جلوثاتيون بيروكسيداز (Glutathione Peroxidase)</div>
+<div class="index-item"><strong>HDAC</strong> — هيستون دياسيتيليز (Histone Deacetylase)</div>
+<div class="index-item"><strong>H/L</strong> — نسبة الخلايا الهيتروفيلية إلى اللمفاوية</div>
+<div class="index-item"><strong>IgA/IgG/IgM</strong> — الأجسام المضادة (Immunoglobulins)</div>
+<div class="index-item"><strong>IL</strong> — إنترلوكين (Interleukin)</div>
+<div class="index-item"><strong>LAB</strong> — بكتيريا حمض اللاكتيك (Lactic Acid Bacteria)</div>
+<div class="index-item"><strong>LBW</strong> — وزن الجسم الحي (Live Body Weight)</div>
+<div class="index-item"><strong>MCFA</strong> — حمض دهني متوسط السلسلة (Medium-Chain Fatty Acid)</div>
+<div class="index-item"><strong>MCT</strong> — ناقل أحادي الكربوكسيل (Monocarboxylate Transporter)</div>
+<div class="index-item"><strong>MDA</strong> — مالون ثنائي الألدهيد (Malondialdehyde)</div>
+<div class="index-item"><strong>MIC</strong> — التركيز المثبط الأدنى (Minimum Inhibitory Concentration)</div>
+<div class="index-item"><strong>NE</strong> — التهاب الأمعاء النخري (Necrotic Enteritis)</div>
+<div class="index-item"><strong>NF-κB</strong> — عامل النسخ النووي كابا بي (Nuclear Factor kappa B)</div>
+<div class="index-item"><strong>OA</strong> — حمض عضوي (Organic Acid)</div>
+<div class="index-item"><strong>pKa</strong> — ثابت تفكك الحمض (Acid Dissociation Constant)</div>
+<div class="index-item"><strong>PPAR</strong> — مستقبل منشط لتكاثر البيروكسيسوم (Peroxisome Proliferator-Activated Receptor)</div>
+<div class="index-item"><strong>SCFA</strong> — حمض دهني قصير السلسلة (Short-Chain Fatty Acid)</div>
+<div class="index-item"><strong>sIgA</strong> — IgA إفرازي (Secretory IgA)</div>
+<div class="index-item"><strong>SOD</strong> — سوبر أكسيد ديسميوتاز (Superoxide Dismutase)</div>
+<div class="index-item"><strong>T-AOC</strong> — قدرة مضادة للأكسدة كلية (Total Antioxidant Capacity)</div>
+<div class="index-item"><strong>TCA</strong> — دورة حمض الستريك (Tricarboxylic Acid / Krebs Cycle)</div>
+<div class="index-item"><strong>TNF-α</strong> — عامل نخر الورم ألفا (Tumor Necrosis Factor alpha)</div>
+<div class="index-item"><strong>Treg</strong> — خلية تائية تنظيمية (Regulatory T Cell)</div>
+<div class="index-item"><strong>VH</strong> — ارتفاع الزغابات (Villus Height)</div>
+<div class="index-item"><strong>ZO-1</strong> — بروتين الوصلة المحكمة (Zona Occludens-1)</div>
+</div>
+</div>
+
+<!-- Master References -->
+<div class="ref-list" id="refs">
+<h2>📚 المراجع الرئيسية — Master Reference List</h2>
+<p style="margin-bottom:15px;color:#4b5563;font-size:14px">مرتبة أبجدياً حسب اسم المؤلف الأول — Sorted alphabetically by first author</p>
+<table id="master-ref-table">
+<tr><th>#</th><th>المرجع</th><th>DOI / الرابط</th></tr>
+<tr><td>1</td><td>Abbas, G., et al. (2023). Augmentation of performance... <em>Agriculture</em>, 13(9), 1765.</td><td><a href="https://doi.org/10.3390/agriculture13091765" target="_blank">10.3390/agriculture13091765</a></td></tr>
+<tr><td>2</td><td>Abd El-Ghany, W. A. (2024). Organic acids in poultry nutrition: A review. <em>Agriculture</em>, 14(10), 1756.</td><td><a href="https://doi.org/10.3390/agriculture14101756" target="_blank">10.3390/agriculture14101756</a></td></tr>
+<tr><td>3</td><td>Abd El-Hack, M. E., et al. (2022). Necrotic enteritis in broiler chickens... <em>Poultry Science</em>, 101(2), 101590.</td><td><a href="https://doi.org/10.1016/j.psj.2021.101590" target="_blank">10.1016/j.psj.2021.101590</a></td></tr>
+<tr><td>4</td><td>Abd El-Hack, M. E., et al. (2024). Formic acid as an antibiotic alternative in broiler diets. <em>Poultry Science</em>, 103(9), 103973.</td><td><a href="https://doi.org/10.1016/j.psj.2024.103973" target="_blank">10.1016/j.psj.2024.103973</a></td></tr>
+<tr><td>5</td><td>Waghmare, S., Gupta, M., Bahiram, K.B., Korde, J.P., Bhat, R., Datar, Y., Rajora, P., Kadam, M.M., Kaore, M., & Kurkure, N.V. (2025). Effects of organic acid blends on the growth performance, intestinal morphology, microbiota, and serum lipid parameters of broiler chickens. <em>Poultry Science</em>, 104(1), 104546.</td><td><a href="https://doi.org/10.1016/j.psj.2024.104546" target="_blank">10.1016/j.psj.2024.104546</a></td></tr>
+<tr><td>6</td><td>Adil, S., Banday, T., Bhat, G. A., Salahuddin, M., Raquib, M., & Shanaz, S. (2011). Response of broiler chicken to dietary supplementation of organic acids. <em>Journal of Central European Agriculture</em>, 12(3), 498-508.</td><td><a href="https://doi.org/10.5513/jcea01/12.3.947" target="_blank">10.5513/jcea01/12.3.947</a></td></tr>
+<tr><td>7</td><td>Ashour, E. A., et al. (2026). A comparative study... <em>Veterinary Medicine and Science</em>.</td><td><a href="https://doi.org/10.1002/vms3.70986" target="_blank">10.1002/vms3.70986</a></td></tr>
+<tr><td>8</td><td>Bedford, A., & Gong, J. (2018). Implications of butyrate... <em>Animal Nutrition</em>, 4(2), 151-159.</td><td><a href="https://doi.org/10.1016/j.aninu.2017.08.010" target="_blank">10.1016/j.aninu.2017.08.010</a></td></tr>
+<tr><td>9</td><td>Brzoska, F., et al. (2013). Effect of organic acids on growth performance of turkeys. <em>Annals of Animal Science</em>, 13(4), 753-766.</td><td><a href="https://sciendo.com/journal/aoas" target="_blank">https://sciendo.com/journal/aoas</a></td></tr>
+<tr><td>10</td><td>Serrano-Gamboa, M. Y., Arce-Menocal, J., Ávila-González, E., López-Coello, C., Garibay-Torres, L., & Herrera-Camacho, J. (2023). Organic acids for broilers: Effects on intestinal morphology and growth performance. <em>Revista Colombiana de Ciencias Pecuarias</em>, 36(2), 55-65.</td><td><a href="https://doi.org/10.17533/udea.rccp.v36n2a1" target="_blank">10.17533/udea.rccp.v36n2a1</a></td></tr>
+<tr><td>11</td><td>Carro, M. D., & Ungerfeld, E. M. (2015). Utilization of organic acids... <em>Biotechnological Approaches in Livestock Production</em>, 177-196.</td><td><a href="https://doi.org/10.1007/978-81-322-2401-3_13" target="_blank">10.1007/978-81-322-2401-3_13</a></td></tr>
+<tr><td>12</td><td>State Council of China. (2017). Regulation on the Administration of Feed and Feed Additives (amended 2017). <em>State Council Order No. 609</em>.</td><td><a href="https://leap.unep.org/en/countries/cn/national-legislation/regulation-administration-feeds-and-feed-additives" target="_blank">FAOLEX</a></td></tr>
+<tr><td>13</td><td>Chowdhury, R., et al. (2009). Effect of citric acid... <em>Journal of the Bangladesh Agricultural University</em>, 7(1).</td><td><a href="https://www.banglajol.info/index.php/JBAU" target="_blank">https://www.banglajol.info/index.php/JBAU</a></td></tr>
+<tr><td>14</td><td>Chukwudi, C. (2025). The effects of organic acids on broiler chicken nutrition: A review. <em>Animal Research and One Health</em>.</td><td><a href="https://doi.org/10.1002/aro2.85" target="_blank">10.1002/aro2.85</a></td></tr>
+<tr><td>15</td><td>den Besten, G., et al. (2013). The role of short-chain fatty acids... <em>Journal of Lipid Research</em>, 54(9), 2325-2340.</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/23821742/" target="_blank">https://pubmed.ncbi.nlm.nih.gov/23821742/</a></td></tr>
+<tr><td>16</td><td>Du, H., Sarwar, I., Ahmad, S., Suheryani, I., Anjum, S., Andlib, S., Kakar, M. U., & Arain, M. A. (2023). Organic acids in poultry industry: A review of nutritional advancements and health benefits. <em>World's Poultry Science Journal</em>, 80(1), 133-153.</td><td><a href="https://doi.org/10.1080/00439339.2023.2262435" target="_blank">10.1080/00439339.2023.2262435</a></td></tr>
+<tr><td>17</td><td>Ducatelle, R., et al. (2023). Poultry gut health and beyond. <em>Animal Nutrition</em>, 13, 240-248.</td><td><a href="https://doi.org/10.1016/j.aninu.2023.03.005" target="_blank">10.1016/j.aninu.2023.03.005</a></td></tr>
+<tr><td>18</td><td>EFSA FEEDAP Panel. (2012). Scientific opinion on the safety and efficacy of acetic acid as a feed additive for all animal species. <em>EFSA Journal</em>, 10(3), 2571.</td><td><a href="https://doi.org/10.2903/j.efsa.2012.2571" target="_blank">10.2903/j.efsa.2012.2571</a></td></tr>
+<tr><td>19</td><td>EFSA FEEDAP Panel. (2018). Safety and efficacy of benzoic acid for pigs and poultry. <em>EFSA Journal</em>, 16(3), 5210.</td><td><a href="https://doi.org/10.2903/j.efsa.2018.5210" target="_blank">10.2903/j.efsa.2018.5210</a></td></tr>
+<tr><td>20</td><td>EFSA FEEDAP Panel. (2015). Scientific opinion on the safety and efficacy of citric acid when used as a technological additive (preservative) for all animal species. <em>EFSA Journal</em>, 13(2), 4009.</td><td><a href="https://doi.org/10.2903/j.efsa.2015.4009" target="_blank">10.2903/j.efsa.2015.4009</a></td></tr>
+<tr><td>21</td><td>EFSA FEEDAP Panel. (2015). Safety and efficacy of lactic acid and calcium lactate when used as technological additives for all animal species. <em>EFSA Journal</em>, 13(12), 4198.</td><td><a href="https://doi.org/10.2903/j.efsa.2015.4198" target="_blank">10.2903/j.efsa.2015.4198</a></td></tr>
+<tr><td>22</td><td>European Commission. (2023). Commission Implementing Regulation (EU) 2023/1417 of 5 July 2023 concerning the authorisation of butyric acid, ethyl butyrate, [...] and diphenyl ether as feed additives for all animal species. <em>Official Journal of the European Union</em>, L 174, 1-8.</td><td><a href="https://eur-lex.europa.eu/eli/reg_impl/2023/1417/oj" target="_blank">https://eur-lex.europa.eu/eli/reg_impl/2023/1417/oj</a></td></tr>
+<tr><td>23</td><td>EFSA FEEDAP Panel. (2015). Scientific opinion... medium-chain fatty acids... <em>EFSA Journal</em>.</td><td><a href="https://www.efsa.europa.eu/" target="_blank">https://www.efsa.europa.eu/</a></td></tr>
+<tr><td>24</td><td>EFSA FEEDAP Panel. (2015). Scientific opinion on the safety and efficacy of sorbic acid and potassium sorbate when used as technological additives for all animal species. <em>EFSA Journal</em>, 13(9), 4239.</td><td><a href="https://doi.org/10.2903/j.efsa.2015.4239" target="_blank">10.2903/j.efsa.2015.4239</a></td></tr>
+<tr><td>25</td><td>EFSA FEEDAP Panel. (2011). Safety and efficacy of propionic acid, sodium propionate, calcium propionate and ammonium propionate for all animal species. <em>EFSA Journal</em>, 9(12), 2446.</td><td><a href="https://doi.org/10.2903/j.efsa.2011.2446" target="_blank">10.2903/j.efsa.2011.2446</a></td></tr>
+<tr><td>26</td><td>EFSA FEEDAP Panel. (2018). Guidance on the submission... <em>EFSA Journal</em>, 16(6), 5273.</td><td><a href="https://doi.org/10.2903/j.efsa.2018.5273" target="_blank">10.2903/j.efsa.2018.5273</a></td></tr>
+<tr><td>27</td><td>EFSA FEEDAP Panel. (2014). Scientific Opinion on the safety and efficacy of formic acid when used as a technological additive for all animal species. <em>EFSA Journal</em>, 12(10), 3827.</td><td><a href="https://doi.org/10.2903/j.efsa.2014.3827" target="_blank">10.2903/j.efsa.2014.3827</a></td></tr>
+<tr><td>28</td><td>EFSA FEEDAP Panel. (2024). Guidance on the assessment of the efficacy of feed additives. <em>EFSA Journal</em>, 22(7), e8856.</td><td><a href="https://doi.org/10.2903/j.efsa.2024.8856" target="_blank">10.2903/j.efsa.2024.8856</a></td></tr>
+<tr><td>29</td><td>EFSA FEEDAP Panel. (2024). Scientific opinions on feed additives.</td><td><a href="https://www.efsa.europa.eu/" target="_blank">https://www.efsa.europa.eu/</a></td></tr>
+<tr><td>30</td><td>EFSA. (2013). Scientific opinion... fumaric acid... <em>EFSA Journal</em>, 11(2), 3102.</td><td><a href="https://doi.org/10.2903/j.efsa.2013.3102" target="_blank">10.2903/j.efsa.2013.3102</a></td></tr>
+<tr><td>34</td><td>European Commission. (2002). Regulation (EC) No 178/2002 establishing EFSA. <em>Official Journal of the European Union</em>, L31, 1-24.</td><td><a href="https://eur-lex.europa.eu/eli/reg/2002/178" target="_blank">https://eur-lex.europa.eu/eli/reg/2002/178</a></td></tr>
+<tr><td>35</td><td>European Commission. (2003). Regulation (EC) No 1831/2003 on additives... <em>Official Journal of the European Union</em>, L268, 29-43.</td><td><a href="https://eur-lex.europa.eu/eli/reg/2003/1831" target="_blank">https://eur-lex.europa.eu/eli/reg/2003/1831</a></td></tr>
+<tr><td>36</td><td>European Commission. (2008). Regulation (EC) No 1333/2008 on food additives... <em>Official Journal of the European Union</em>, L354, 16-33.</td><td><a href="https://eur-lex.europa.eu/eli/reg/2008/1333" target="_blank">https://eur-lex.europa.eu/eli/reg/2008/1333</a></td></tr>
+<tr><td>37</td><td>European Commission. (2009). Regulation (EC) No 767/2009 on feed labeling... <em>Official Journal of the European Union</em>, L229, 1-28.</td><td><a href="https://eur-lex.europa.eu/eli/reg/2009/767" target="_blank">https://eur-lex.europa.eu/eli/reg/2009/767</a></td></tr>
+<tr><td>38</td><td>European Commission. (2012). Regulation (EU) No 231/2012... <em>Official Journal of the European Union</em>, L83, 1-295.</td><td><a href="https://eur-lex.europa.eu/eli/reg/2012/231" target="_blank">https://eur-lex.europa.eu/eli/reg/2012/231</a></td></tr>
+<tr><td>39</td><td>European Commission. (2015). Regulation (EU) 2015/2293... <em>Official Journal of the European Union</em>, L323, 1-12.</td><td><a href="https://eur-lex.europa.eu/eli/reg/2015/2293" target="_blank">https://eur-lex.europa.eu/eli/reg/2015/2293</a></td></tr>
+<tr><td>40</td><td>European Commission. (2019). Regulation (EU) 2019/1381... <em>Official Journal of the European Union</em>, L231, 1-28.</td><td><a href="https://eur-lex.europa.eu/eli/reg/2019/1381" target="_blank">https://eur-lex.europa.eu/eli/reg/2019/1381</a></td></tr>
+<tr><td>41</td><td>European Commission. (2020). Farm to Fork Strategy. COM(2020) 381 final.</td><td><a href="https://food.ec.europa.eu/horizontal-topics/farm-fork-strategy_en" target="_blank">https://food.ec.europa.eu/horizontal-topics/farm-fork-strategy_en</a></td></tr>
+<tr><td>42</td><td>European Parliament and Council. (2003). Regulation (EC) No 1831/2003 on additives for use in animal nutrition. <em>Official Journal of the European Union</em>, L268, 29-43.</td><td><a href="https://eur-lex.europa.eu/eli/reg/2003/1831/oj" target="_blank">eur-lex.europa.eu</a></td></tr>
+<tr><td>43</td><td>FDA. (2024). 21 CFR Part 582 - Substances Generally Recognized as Safe.</td><td><a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-E/part-582" target="_blank">https://www.ecfr.gov/current/title-21/chapter-I/subchapter-E/part-582</a></td></tr>
+<tr><td>44</td><td>FDA. (2024). Generally Recognized as Safe (GRAS) substances.</td><td><a href="https://www.fda.gov/food/food-ingredients-packaging/generally-recognized-safe-gras" target="_blank">https://www.fda.gov/food/food-ingredients-packaging/generally-recognized-safe-gras</a></td></tr>
+<tr><td>45</td><td>Cai, F., Huang, M., Liu, W., Wan, X., Qiu, K., & Xu, X. (2025). Dietary addition of compound organic acids... <em>Frontiers in Nutrition</em>, 12, 1536606.</td><td><a href="https://doi.org/10.3389/fnut.2025.1536606" target="_blank">10.3389/fnut.2025.1536606</a></td></tr>
+<tr><td>46</td><td>Gerzilov, V., & Hristakieva, P. (2025). Organic acids supplementation in poultry nutrition: A review. <em>Open Veterinary Journal</em>, 15(8).</td><td><a href="https://doi.org/10.5455/OVJ.2025.v15.i8.8" target="_blank">10.5455/OVJ.2025.v15.i8.8</a></td></tr>
+<tr><td>47</td><td>Gheller, L. S., et al. (2020). Effects of organic acid-based products... <em>Animal Feed Science and Technology</em>, 261, 114406.</td><td><a href="https://doi.org/10.1016/j.anifeedsci.2020.114406" target="_blank">10.1016/j.anifeedsci.2020.114406</a></td></tr>
+<tr><td>48</td><td>Giannenas, I. A., Papaneophytou, C. P., Tsalie, E., Triantafillou, E., Tontis, D., & Kontopidis, G. A. (2014). The effects of benzoic acid and essential oil compounds in combination with protease on the performance of chickens. <em>Journal of Animal and Feed Sciences</em>, 23(1), 73-81.</td><td><a href="https://doi.org/10.22358/jafs/65719/2014" target="_blank">10.22358/jafs/65719/2014</a></td></tr>
+<tr><td>50</td><td>Haddoum, A., Berrama, Z., Kerbache, I., Moula, N., Khelef, D., & Souames, S. (2025). Effect of organic acids salts supplementation on milk production, milk composition and blood parameters in early lactation dairy cows. <em>Large Animal Review</em>, 31(5), 213-218.</td><td><a href="https://www.largeanimalreview.com/index.php/lar/article/view/1022" target="_blank">Large Animal Review article</a></td></tr>
+<tr><td>51</td><td>Hermans, D., Martel, A., Van Deun, K., Verlinden, M., Van Immerseel, F., Garmyn, A., Messens, W., Heyndrickx, M., Haesebrouck, F., & Pasmans, F. (2010). Intestinal mucus protects <em>Campylobacter jejuni</em> in the ceca of colonized broiler chickens against the bactericidal effects of medium-chain fatty acids. <em>Poultry Science</em>, 89(6), 1144-1155.</td><td><a href="https://doi.org/10.3382/ps.2010-00717" target="_blank">10.3382/ps.2010-00717</a></td></tr>
+<tr><td>52</td><td>Hernandez, F., et al. (2006). Effect of formic acid... <em>British Poultry Science</em>, 47(1), 50-56.</td><td><a href="https://doi.org/10.1080/00071660500475574" target="_blank">10.1080/00071660500475574</a></td></tr>
+<tr><td>53</td><td>Hofacre, C. L., & Rosales, A. G. (2022). Antibiotic-free and reduced antibiotic use in broiler production: Predisposing factors and control strategies for necrotic enteritis. <em>Aviagen Focus</em>.</td><td><a href="https://aviagen.com/assets/Tech_Center/Broiler_Breeder_Tech_Articles/English/Focus-ABF-NecroticEnteritis-2022-EN.pdf" target="_blank">aviagen.com</a></td></tr>
+<tr><td>54</td><td>Islam, K. M. S., Schaeublin, H., Wenk, C., Wanner, M., & Liesegang, A. (2012). Effect of dietary citric acid on the performance and mineral metabolism of broiler. <em>Journal of Animal Physiology and Animal Nutrition</em>, 96(5), 808-817.</td><td><a href="https://doi.org/10.1111/j.1439-0396.2011.01225.x" target="_blank">10.1111/j.1439-0396.2011.01225.x</a></td></tr>
+<tr><td>55</td><td>Nguyen, D. H., & Kim, I. H. (2020). Protected organic acids improved growth performance, nutrient digestibility, and decreased gas emission in broilers. <em>Animals</em>, 10(3), 416.</td><td><a href="https://doi.org/10.3390/ani10030416" target="_blank">10.3390/ani10030416</a></td></tr>
+<tr><td>56</td><td>Khan, S. H., & Iqbal, J. (2015). Recent advances... <em>Journal of Applied Animal Research</em>, 44(1), 359-369.</td><td><a href="https://doi.org/10.1080/09712119.2015.1079527" target="_blank">10.1080/09712119.2015.1079527</a></td></tr>
+<tr><td>57</td><td>Kihal, A., Puyalto, M., & Mallo, J. J. (2025). Effect of feeding protected sodium butyrate... <em>Poultry Science</em>, 104(11), 105683.</td><td><a href="https://doi.org/10.1016/j.psj.2025.105683" target="_blank">10.1016/j.psj.2025.105683</a></td></tr>
+<tr><td>58</td><td>Ko, M., et al. (2025). Effects of coated butyrate and organic acid-essential oil... <em>Poultry Science</em>, 105504.</td><td><a href="https://doi.org/10.1016/j.psj.2025.105504" target="_blank">10.1016/j.psj.2025.105504</a></td></tr>
+<tr><td>59</td><td>Kristensen, N. B., et al. (2009). Effects of propionic acid... <em>Animal Feed Science and Technology</em>, 153(1-2), 1-14.</td><td><a href="https://www.sciencedirect.com/journal/animal-feed-science-and-technology" target="_blank">https://www.sciencedirect.com/journal/animal-feed-science-and-technology</a></td></tr>
+<tr><td>60</td><td>Li, Z., et al. (2018). Effects of fumaric acid supplementation... <em>Journal of Animal Science and Biotechnology</em>, 9, 21.</td><td><a href="https://doi.org/10.1186/s40104-018-0235-3" target="_blank">10.1186/s40104-018-0235-3</a></td></tr>
+<tr><td>61</td><td>Liu, L., et al. (2021). Biological function of short-chain fatty acids... <em>Frontiers in Veterinary Science</em>, 8, 736739.</td><td><a href="https://doi.org/10.3389/fvets.2021.736739" target="_blank">10.3389/fvets.2021.736739</a></td></tr>
+<tr><td>62</td><td>Maigaard, M., et al. (2024). Effects of dietary nitrate, fumaric acid... <em>Livestock Science</em>, 289, 105572.</td><td><a href="https://doi.org/10.1016/j.livsci.2024.105572" target="_blank">10.1016/j.livsci.2024.105572</a></td></tr>
+<tr><td>63</td><td>Malik, M. I., Capucchio, M. T., Tunkala, B. Z., Muneeb, M., Ncho, C. M., Hao, L., & Cheng, L. (2025). The effect of fumaric acid on ruminant enteric methane emission and ruminal volatile fatty acids concentration: A meta-analysis. <em>Journal of Animal Science</em>, 103, skaf362.</td><td><a href="https://doi.org/10.1093/jas/skaf362" target="_blank">10.1093/jas/skaf362</a></td></tr>
+<tr><td>64</td><td>Mani-Lopez, E., Garcia, H. S., & Lopez-Malo, A. (2012). Organic acids as antimicrobials... <em>Food Research International</em>, 45(2), 713-721.</td><td><a href="https://doi.org/10.1016/j.foodres.2011.04.043" target="_blank">10.1016/j.foodres.2011.04.043</a></td></tr>
+<tr><td>65</td><td>Mao, S. Y., et al. (2008). Effect of disodium fumarate... <em>Animal Feed Science and Technology</em>, 140(3-4), 293-306.</td><td><a href="https://doi.org/10.1016/j.anifeedsci.2007.04.001" target="_blank">10.1016/j.anifeedsci.2007.04.001</a></td></tr>
+<tr><td>66</td><td>Martin, S. A. (1998). Manipulation of ruminal fermentation... <em>Journal of Animal Science</em>, 76(12), 3123-3132.</td><td><a href="https://doi.org/10.2527/1998.76123123x" target="_blank">10.2527/1998.76123123x</a></td></tr>
+<tr><td>67</td><td>van Kuijk, S. J. A., & Han, Y. (2021). Efficacy of a synergistic blend of organic acids and ß-1,4 mannobiose on cecal Salmonella counts and growth performance in Salmonella challenged broiler chickens: A meta-analysis. <em>Animals</em>, 11(10), 2988.</td><td><a href="https://doi.org/10.3390/ani11102988" target="_blank">10.3390/ani11102988</a></td></tr>
+<tr><td>68</td><td>Al Hakeem, W. G., Fathima, S., Shanmugasundaram, R., & Selvaraj, R. K. (2022). Campylobacter jejuni in poultry: Pathogenesis and control strategies. <em>Microorganisms</em>, 10(11), 2134.</td><td><a href="https://doi.org/10.3390/microorganisms10112134" target="_blank">10.3390/microorganisms10112134</a></td></tr>
+<tr><td>69</td><td>Nhara, R., & Baloyi, J. J. (2025). Complementary effects... <em>Animals</em>, 15(19), 2910.</td><td><a href="https://doi.org/10.3390/ani15192910" target="_blank">10.3390/ani15192910</a></td></tr>
+<tr><td>70</td><td>Paul, S. K., Halder, G., Mondal, M. K., & Samanta, G. (2007). Effect of organic acid salt on the performance and gut health of broiler chicken. <em>Journal of Poultry Science</em>, 44(4), 389-395.</td><td><a href="https://doi.org/10.2141/jpsa.44.389" target="_blank">10.2141/jpsa.44.389</a></td></tr>
+<tr><td>71</td><td>Sharifuzzaman, M., Mun, H.-S., Ampode, K. M. B., Lagua, E. B., Park, H.-R., Kim, Y.-H., Hasan, M. K., & Yang, C.-J. (2025). Optimizing broiler growth, health, and meat quality with citric acid: Assessing the optimal dose and environmental impact. <em>Poultry Science</em>, 104(2), 104668.</td><td><a href="https://doi.org/10.1016/j.psj.2024.104668" target="_blank">10.1016/j.psj.2024.104668</a></td></tr>
+<tr><td>72</td><td>Polycarpo, G. V., Andretta, I., Kipper, M., Cruz-Polycarpo, V. C., Dadalt, J. C., Rodrigues, P. H. M., & Albuquerque, R. (2017). Meta-analytic study of organic acids as an alternative performance-enhancing feed additive to antibiotics for broiler chickens. <em>Poultry Science</em>, 96(10), 3645-3653.</td><td><a href="https://doi.org/10.3382/ps/pex178" target="_blank">10.3382/ps/pex178</a></td></tr>
+<tr><td>73</td><td>Qaisrani, S. N., van Krimpen, M. M., Kwakkel, R. P., Verstegen, M. W. A., & Hendriks, W. H. (2015). Diet structure, butyric acid, and fermentable carbohydrates influence growth performance, gut morphology, and cecal fermentation characteristics in broilers. <em>Poultry Science</em>, 94(9), 2152-2164.</td><td><a href="https://doi.org/10.3382/ps/pev003" target="_blank">10.3382/ps/pev003</a></td></tr>
+<tr><td>74</td><td>Reichardt, N., Duncan, S. H., Young, P., Belenguer, A., McWilliam Leitch, C., Scott, K. P., Flint, H. J., & Louis, P. (2014). Phylogenetic distribution of three pathways for propionate production within the human gut microbiota. <em>The ISME Journal</em>, 8(6), 1323-1335.</td><td><a href="https://doi.org/10.1038/ismej.2014.14" target="_blank">10.1038/ismej.2014.14</a></td></tr>
+<tr><td>75</td><td>Ricke, S. C., Dittoe, D. K., & Richardson, K. E. (2020). Formic acid as an antimicrobial... <em>Frontiers in Veterinary Science</em>, 7, 563.</td><td><a href="https://doi.org/10.3389/fvets.2020.00563" target="_blank">10.3389/fvets.2020.00563</a></td></tr>
+<tr><td>76</td><td>Riviere, A., et al. (2016). Bifidobacteria and butyrate-producing colon bacteria... <em>Frontiers in Microbiology</em>, 7, 979.</td><td><a href="https://doi.org/10.3389/fmicb.2016.00979" target="_blank">10.3389/fmicb.2016.00979</a></td></tr>
+<tr><td>77</td><td>Ruppin, H., et al. (1980). Absorption of short-chain fatty acids... <em>Gastroenterology</em>, 78(6), 1500-1507.</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/6768637/" target="_blank">https://pubmed.ncbi.nlm.nih.gov/6768637/</a></td></tr>
+<tr><td>78</td><td>Saleem, K., et al. (2020). Effects of dietary organic acids... <em>Tropical Animal Health and Production</em>, 52, 3589-3596.</td><td><a href="https://doi.org/10.1007/s11250-020-02396-2" target="_blank">10.1007/s11250-020-02396-2</a></td></tr>
+<tr><td>79</td><td>Samanta, S., Haldar, S., & Ghosh, T. K. (2010). Effect of organic acid supplementation... <em>Journal of Poultry Science</em>, 47(2), 139-147.</td><td><a href="https://www.jstage.jst.go.jp/article/jpsa/47/2/47_2_139/_article" target="_blank">https://www.jstage.jst.go.jp/article/jpsa/47/2/47_2_139/_article</a></td></tr>
+<tr><td>80</td><td>SFDA. (2019). نظام الأعلاف والمضافات العلفية. الهيئة العامة للغذاء والدواء السعودية.</td><td><a href="https://www.sfda.gov.sa/" target="_blank">https://www.sfda.gov.sa/</a></td></tr>
+<tr><td>81</td><td>Skrivanova, E., et al. (2006). Susceptibility of Escherichia coli... <em>Veterinarni medicina</em>, 51(3), 81-88.</td><td><a href="https://doi.org/10.17221/5524-VETMED" target="_blank">10.17221/5524-VETMED</a></td></tr>
+<tr><td>82</td><td>Szabo, R. T., et al. (2023). Effects of short- and medium-chain fatty acids... <em>Microorganisms</em>, 11(7), 1642.</td><td><a href="https://doi.org/10.3390/microorganisms11071642" target="_blank">10.3390/microorganisms11071642</a></td></tr>
+<tr><td>83</td><td>Thompson, J. L., & Hinton, M. (1997). Antibacterial activity... <em>British Poultry Science</em>, 38(5), 531-535.</td><td><a href="https://doi.org/10.1080/00071669708417941" target="_blank">10.1080/00071669708417941</a></td></tr>
+<tr><td>84</td><td>Timmerman, L., et al. (2010). Control of Clostridium perfringens... <em>Avian Pathology</em>, 39(2).</td><td><a href="https://doi.org/10.1080/03079451003610586" target="_blank">10.1080/03079451003610586</a></td></tr>
+<tr><td>85</td><td>Ungerfeld, E. M. (2018). Inhibition of rumen methanogenesis... <em>Frontiers in Veterinary Science</em>, 5, 113.</td><td><a href="https://doi.org/10.3389/fvets.2018.00113" target="_blank">10.3389/fvets.2018.00113</a></td></tr>
+<tr><td>86</td><td>Van Der Wielen, P. W. J. J., et al. (2000). Role of volatile fatty acids... <em>Applied and Environmental Microbiology</em>, 66(6), 2536-2540.</td><td><a href="https://doi.org/10.1128/AEM.66.6.2536-2540.2000" target="_blank">10.1128/AEM.66.6.2536-2540.2000</a></td></tr>
+<tr><td>87</td><td>Van Immerseel, F., et al. (2004). Medium-chain fatty acids decrease colonization... <em>Applied and Environmental Microbiology</em>, 70(6), 3582-3587.</td><td><a href="https://doi.org/10.1128/AEM.70.6.3582-3587.2004" target="_blank">10.1128/AEM.70.6.3582-3587.2004</a></td></tr>
+<tr><td>88</td><td>Wang, C., et al. (2009). Effects of citric acid supplementation... <em>Journal of the Science of Food and Agriculture</em>, 89(13), 2282-2287.</td><td><a href="https://doi.org/10.1002/jsfa.3724" target="_blank">10.1002/jsfa.3724</a></td></tr>
+<tr><td>89</td><td>Wang, J., et al. (2025). A systematic review and meta-analysis... <em>Poultry Science</em>, 104(12), 106075.</td><td><a href="https://doi.org/10.1016/j.psj.2025.106075" target="_blank">10.1016/j.psj.2025.106075</a></td></tr>
+<tr><td>90</td><td>Yamada, M., et al. (2023). Batch culture analysis... <em>Animal Science Journal</em>, 94, e13873.</td><td><a href="https://doi.org/10.1111/asj.13873" target="_blank">10.1111/asj.13873</a></td></tr>
+<tr><td>91</td><td>Zentek, J., Ferrara, F., Pieper, R., Tedin, L., Meyer, W., & Vahjen, W. (2013). Effects of dietary combinations of organic acids and medium chain fatty acids on the gastrointestinal microbial ecology and bacterial metabolites in the digestive tract of weaning piglets. <em>Journal of Animal Science</em>, 91(7), 3200-3210.</td><td><a href="https://doi.org/10.2527/jas.2012-5673" target="_blank">10.2527/jas.2012-5673</a></td></tr>
+<tr><td>92</td><td>Zhou, X., et al. (2024). Enteric methane emissions... <em>Frontiers in Veterinary Science</em>, 11, 1479535.</td><td><a href="https://doi.org/10.3389/fvets.2024.1479535" target="_blank">10.3389/fvets.2024.1479535</a></td></tr>
+<tr><td>93</td><td>Ebeid, T. A., & Al-Homidan, I. H. (2021). Organic acids and their potential role for modulating the gastrointestinal tract, antioxidative status, immune response, and performance in poultry: A review. <em>World's Poultry Science Journal</em>, 77(1), 1-19.</td><td><a href="https://doi.org/10.1080/00439339.2021.1881347" target="_blank">10.1080/00439339.2021.1881347</a></td></tr>
+<tr><td>94</td><td>Islam, Z., Sultan, A., Khan, S., et al. (2024). Effects of an organic acids blend and coated essential oils on broiler growth performance, blood biochemical profile, gut health, and nutrient digestibility. <em>Italian Journal of Animal Science</em>, 23(1), 152-163.</td><td><a href="https://doi.org/10.1080/1828051X.2023.2297562" target="_blank">10.1080/1828051X.2023.2297562</a></td></tr>
+<tr><td>95</td><td>Ma, J., Wang, J., Mahfuz, S., Long, S., Wu, D., Gao, J., & Piao, X. (2021). Supplementation of mixed organic acids improves growth performance, meat quality, gut morphology and volatile fatty acids of broiler chicken. <em>Animals</em>, 11(11), 3020.</td><td><a href="https://doi.org/10.3390/ani11113020" target="_blank">10.3390/ani11113020</a></td></tr>
+<tr><td>96</td><td>Menconi, A., Kuttappan, V. A., Hernandez-Velasco, X., et al. (2014). Evaluation of a commercially available organic acid product on body weight loss, carcass yield, and meat quality during preslaughter feed withdrawal in broiler chickens. <em>Poultry Science</em>, 93(4), 1010-1017.</td><td><a href="https://doi.org/10.3382/ps.2013-03444" target="_blank">10.3382/ps.2013-03444</a></td></tr>
+<tr><td>97</td><td>Xu, C., Liu, Q., Xu, M., Ayalew, H., Iqbal, W., Lin, J., Song, J., Jin, L., Song, Z., & Zhang, H. (2025). Dietary medium-chain fatty acids mitigate Escherichia coli O78 infection in broilers by enhancing intestinal immune barrier and modulating microbiota. <em>Poultry Science</em>, 104(11), 105775.</td><td><a href="https://doi.org/10.1016/j.psj.2025.105775" target="_blank">10.1016/j.psj.2025.105775</a></td></tr>
+<tr><td>98</td><td>Kumar, A., Toghyani, M., Kheravii, S. K., Pineda, L., Han, Y., Swick, R. A., & Wu, S. B. (2021). Potential of blended organic acids to improve performance and health of broilers infected with necrotic enteritis. <em>Animal Nutrition</em>, 7(2), 440-449.</td><td><a href="https://doi.org/10.1016/j.aninu.2020.11.006" target="_blank">10.1016/j.aninu.2020.11.006</a></td></tr>
+<tr><td>99</td><td>Stamilla, A., Messina, A., Sallemi, S., Condorelli, L., Antoci, F., Puleio, R., Loria, G. R., Cascone, G., & Lanza, M. (2020). Effects of microencapsulated blends of organic acids (OA) and essential oils (EO) as a feed additive for broiler chicken. A focus on growth performance, gut morphology and microbiology. <em>Animals</em>, 10(3), 442.</td><td><a href="https://doi.org/10.3390/ani10030442" target="_blank">10.3390/ani10030442</a></td></tr>
+</table>
+</div>
+
+<footer>
+<p>📘 <strong>الأحماض العضوية في تغذية الدواجن — Organic Acids in Poultry Nutrition</strong></p>
+<p>تأليف: أ.د. كمال النجمي | جميع الحقوق محفوظة © 2025-2026</p>
+<p>تم الإنشاء باستخدام <strong>ELNAGMY MASTER SCIENTIFIC BOOK ENGINE v1.0</strong></p>
+<p>📧 <a href="mailto:Drelnagmy@gmail.com" style="color:#93c5fd">Drelnagmy@gmail.com</a> | ▶ <a href="https://youtube.com/@ElnagmyConsultingOffice" target="_blank" style="color:#93c5fd">YouTube</a> | f <a href="https://facebook.com/drelnagmy" target="_blank" style="color:#93c5fd">Facebook</a></p>
+</footer>
+
+<script>
+// Subject Index Data
+const subjects = {
+'أ':['أحماض دهنية قصيرة السلسلة (SCFAs): ف2، ف9، ف20','أحماض دهنية متوسطة السلسلة (MCFAs): ف20','أمتصاص الأحماض العضوية: ف9','إجهاد تأكسدي: ف8، ف21','إضافات علفية: ف28','أغنام: ف31','أمهات التسمين: ف22','أيض الأحماض العضوية: ف9'],
+'ب':['بروتيوبكتيريا: ف6، ف20','بروتينات رابطة محكمة (Tight Junctions): ف7، ف13','بط: ف23','بكتيريا حمض اللاكتيك: ف14','بنزوات الصوديوم: ف16','أبقار: ف31'],
+'ت':['تأثير ميكروبيومي: ف6، ف20','تخمر: ف3، ف14','تغليف الأحماض (Encapsulation): ف27','تغذية الدجاج البياض: ف22','تغذية فروج اللحم: ف21','توجيهات مستقبلية: ف30'],
+'ث':['ثيمول (Thymol): ف28'],
+'ج':['جرعات الأحماض العضوية: ف10-20','جودة البيض: ف22','جودة اللحم: ف21','جودة الذبيحة: ف21'],
+'ح':['حمض الخليك (Acetic): ف11','حمض الزبدة (Butyric): ف13','حمض الستريك (Citric): ف15','حمض السوربيك (Sorbic): ف19','حمض الفورميك (Formic): ف10','حمض الفوماريك (Fumaric): ف17','حمض اللاكتيك (Lactic): ف14','حمض الماليك (Malic): ف18','حمض البروبيونيك (Propionic): ف12','حمض البنزويك (Benzoic): ف16','حفظ العلف: ف12، ف16','حموضة كرشية (SARA): ف31'],
+'خ':['خلايا تائية تنظيمية (Tregs): ف13','خلايا كأسية (Goblet Cells): ف13'],
+'د':['دجاج بياض: ف22','دورة كريبس (TCA): ف9، ف15، ف18','دهون البطن: ف12، ف21'],
+'ر':['رومي: ف23','روابط تفاعلية DOI/PubMed: جميع الفصول'],
+'ز':['زيوت أساسية (EOs): ف28','زغابات معوية: ف7، ف10'],
+'س':['سالمونيلا: ف24','سائل التخمر (Fermented Liquid Feed): ف14','سبيرولينا: ف10','سترات الصوديوم: ف15','سكريات قليلة (FOS/GOS): ف28','سمان: ف23','سموم فطرية: ف12، ف16'],
+'ص':['صحة الأمعاء: ف7','صيغة جزيئية: ف10-20'],
+'ض':['ضواغط الأعلاف (Pelleting): ف29'],
+'ط':['طاقة استقلابية: ف17، ف20','طب الأمعاء المخاطي: ف13'],
+'ع':['علف: ف21، ف22'],
+'غ':['غشاء مخاطي معوي: ف7','غشاء بكتيري: ف4، ف10'],
+'ف':['فايتاز (Phytase): ف15، ف28','فهرس: هذه الصفحة','فروج اللحم: ف21','فيتامينات: ف28','فطريات (Molds): ف12، ف16'],
+'ك':['كامبيلوباكتر (Campylobacter): ف25','كابريليك (C8): ف20','كابريك (C10): ف20','كابرويك (C6): ف20','كرش (Rumen): ف31','كيمياء الأحماض: ف2'],
+'ل':['لوريك (C12): ف20','ليزوزيم (Lysozyme): ف8، ف20'],
+'م':['ماليك أسيد: ف18','ماشية تسمين: ف31','ماعز: ف31','مجترات: ف31','مكافحة حيوية: ف24-26','مضادات أكسدة: ف8، ف13','مضادات حيوية: ف29','معادن (Ca, P, Zn): ف15','معدل التحويل الغذائي (FCR): ف21','مقدمة: ف1','ميثان (CH₄): ف31','ميكروبيوم معوي: ف6','ميكروبيوم كرشي: ف31','مونوكابريلين: ف26','مونولورين: ف26','مونوغليسيريدات: ف20'],
+'ن':['نانو كبسولات: ف27','النعام: ف23','ناقلات MCT: ف9','نيكروتك إنترايتس: ف26'],
+'ه':['هيستون دياسيتيليز (HDAC): ف13'],
+}
+
+const indexGrid = document.getElementById('indexGrid');
+let indexHTML = '';
+for (const [letter, items] of Object.entries(subjects)) {
+indexHTML += '<div class="index-letter">' + letter + '</div>';
+items.forEach(function(item) {
+const linkMatch = item.match(/ف\d+/g);
+let display = item;
+if (linkMatch) {
+display = item.replace(/ف(\d+)/g, (m, num) => {
+const chapters = {'1':'الأول','2':'الثاني','3':'الثالث','4':'الرابع','5':'الخامس','6':'السادس','7':'السابع','8':'الثامن','9':'التاسع','10':'العاشر','11':'الحادي_عشر','12':'الثاني_عشر','13':'الثالث_عشر','14':'الرابع_عشر','15':'الخامس_عشر','16':'السادس_عشر','17':'السابع_عشر','18':'الثامن_عشر','19':'التاسع_عشر','20':'العشرون','21':'الحادي_والعشرون','22':'الثاني_والعشرون','23':'الثالث_والعشرون','24':'الرابع_والعشرون','25':'الخامس_والعشرون','26':'السادس_والعشرون','27':'السابع_والعشرون','28':'الثامن_والعشرون','29':'التاسع_والعشرون','30':'الثلاثون','31':'الحادي_والثلاثون'};
+const names = {'1':'مقدمة','2':'كيمياء','3':'تصنيف','4':'آلية_العمل','5':'pH','6':'ميكروبيوم','7':'صحة_الأمعاء','8':'المناعة','9':'أيض_وامتصاص','10':'حمض_الفورميك','11':'حمض_الخليك','12':'حمض_البروبيونيك','13':'حمض_الزبدة','14':'حمض_اللاكتيك','15':'حمض_الستريك','16':'حمض_البنزويك','17':'حمض_الفوماريك','18':'حمض_الماليك','19':'حمض_السوربيك','20':'MCFAs','21':'تطبيقات_فروج_اللحم','22':'تطبيقات_الدجاج_البياض','23':'تطبيقات_الرومي_وغيرها','24':'مكافحة_السالمونيلا','25':'مكافحة_كامبيلوباكتر','26':'مكافحة_كلوستريديوم','27':'الأحماض_المغلفة','28':'التداخل_مع_الإضافات','29':'التشريعات_الأوروبية','30':'التوجهات_المستقبلية','31':'الأحماض_العضوية_في_تغذية_المجترات'};
+const f = chapters[num] || num;
+const n = names[num] || '';
+return '<a href="الفصل_' + f + '_' + n + '.html">ف' + num + '</a>';
+});
+}
+indexHTML += '<div class="index-item">' + display + '</div>';
+});
+}
+indexGrid.innerHTML = indexHTML;
+
+// Search Function
+function searchBook() {
+const q = document.getElementById('searchInput').value.toLowerCase().trim();
+const results = document.getElementById('searchResults');
+if (q.length < 2) { results.innerHTML = ''; return; }
+
+const allChapters = [
+{num:'1',name:'مقدمة',file:'الفصل_الأول_مقدمة.html',keywords:'مقدمة تعريف تاريخ acids organic acids تعريفية'},
+{num:'2',name:'كيمياء الأحماض العضوية',file:'الفصل_الثاني_كيمياء_الأحماض_العضوية.html',keywords:'كيمياء Chemistry pKa بنية هيكل'},
+{num:'3',name:'تصنيف الأحماض العضوية',file:'الفصل_الثالث_تصنيف_الأحماض_العضوية.html',keywords:'تصنيف Classification SCFA MCFA'},
+{num:'4',name:'آلية عمل الأحماض العضوية',file:'الفصل_الرابع_آلية_العمل.html',keywords:'آلية عمل Mechanism موت الخلية البكتيرية'},
+{num:'5',name:'تأثير الأحماض على pH',file:'الفصل_الخامس_pH.html',keywords:'pH حموضة Acidification قانصة حوصلة'},
+{num:'6',name:'الميكروبيوم المعوي',file:'الفصل_السادس_الميكروبيوم.html',keywords:'ميكروبيوم Microbiome ميكروفلورا أمعاء'},
+{num:'7',name:'صحة الأمعاء',file:'الفصل_السابع_صحة_الأمعاء.html',keywords:'صحة أمعاء Gut Health حاجز ZO-1 Claudin'},
+{num:'8',name:'المناعة',file:'الفصل_الثامن_المناعة.html',keywords:'مناعة Immune GALT IgA IgG سيتوكين Cytokine'},
+{num:'9',name:'أيض وامتصاص',file:'الفصل_التاسع_أيض_وامتصاص.html',keywords:'أيض Metabolism امتصاص Absorption كبد Liver MCT'},
+{num:'10',name:'حمض الفورميك',file:'الفصل_العاشر_حمض_الفورميك.html',keywords:'فورميك Formic E236 Salmonella'},
+{num:'11',name:'حمض الخليك',file:'الفصل_الحادي_عشر_حمض_الخليك.html',keywords:'خليك Acetic E260 خل Vinegar'},
+{num:'12',name:'حمض البروبيونيك',file:'الفصل_الثاني_عشر_حمض_البروبيونيك.html',keywords:'بروبيونيك Propionic E280 عفن Mold فطريات'},
+{num:'13',name:'حمض الزبدة',file:'الفصل_الثالث_عشر_حمض_الزبدة.html',keywords:'زبدة Butyric بوتيرات Butyrate HDAC Treg'},
+{num:'14',name:'حمض اللاكتيك',file:'الفصل_الرابع_عشر_حمض_اللاكتيك.html',keywords:'لاكتيك Lactic E270 LAB Campylobacter'},
+{num:'15',name:'حمض الستريك',file:'الفصل_الخامس_عشر_حمض_الستريك.html',keywords:'ستريك Citric E330 معادن Calcium TCA'},
+{num:'16',name:'حمض البنزويك',file:'الفصل_السادس_عشر_حمض_البنزويك.html',keywords:'بنزويك Benzoic E210 هيبوريك Hippuric'},
+{num:'17',name:'حمض الفوماريك',file:'الفصل_السابع_عشر_حمض_الفوماريك.html',keywords:'فوماريك Fumaric E297 TCA طاقة'},
+{num:'18',name:'حمض الماليك',file:'الفصل_الثامن_عشر_حمض_الماليك.html',keywords:'ماليك Malic E296 AMPK PPAR'},
+{num:'19',name:'حمض السوربيك',file:'الفصل_التاسع_عشر_حمض_السوربيك.html',keywords:'سوربيك Sorbic E200 حافظة Mold'},
+{num:'20',name:'MCFAs',file:'الفصل_العشرون_MCFAs.html',keywords:'MCFA كابريليك لوريك Caprylic Lauric C8 C10 C12'},
+{num:'21',name:'تطبيقات فروج اللحم',file:'الفصل_الحادي_والعشرون_تطبيقات_فروج_اللحم.html',keywords:'فروج Broiler لحم Meat نمو FCR'},
+{num:'22',name:'تطبيقات الدجاج البياض',file:'الفصل_الثاني_والعشرون_تطبيقات_الدجاج_البياض.html',keywords:'بياض Layer بيض Egg قشرة'},
+{num:'23',name:'تطبيقات الرومي وغيرها',file:'الفصل_الثالث_والعشرون_تطبيقات_الرومي_وغيرها.html',keywords:'رومي Turkey بط Duck سمان Quail نعام Ostrich'},
+{num:'24',name:'مكافحة السالمونيلا',file:'الفصل_الرابع_والعشرون_مكافحة_السالمونيلا.html',keywords:'سالمونيلا Salmonella مكافحة تسمم'},
+{num:'25',name:'مكافحة الكامبيلوباكتر',file:'الفصل_الخامس_والعشرون_مكافحة_كامبيلوباكتر.html',keywords:'كامبيلوباكتر Campylobacter تسمم غذائي'},
+{num:'26',name:'مكافحة كلوستريديوم',file:'الفصل_السادس_والعشرون_مكافحة_كلوستريديوم.html',keywords:'كلوستريديوم Clostridium C. perfringens نيكروتك NE'},
+{num:'27',name:'الأحماض المغلفة',file:'الفصل_السابع_والعشرون_الأحماض_المغلفة.html',keywords:'مغلف Encapsulated Coating نانو Nano'},
+{num:'28',name:'التداخل مع الإضافات',file:'الفصل_الثامن_والعشرون_التداخل_مع_الإضافات.html',keywords:'تداخل Interaction تآزر Synergy Probitoic EO'},
+{num:'29',name:'التشريعات',file:'الفصل_التاسع_والعشرون_التشريعات_الأوروبية.html',keywords:'تشريع Legislation EFSA قانون Regulation رقم E'},
+{num:'30',name:'التوجهات المستقبلية',file:'الفصل_الثلاثون_التوجهات_المستقبلية.html',keywords:'مستقبل Future ابتكار Innovation AI Nano'},
+{num:'31',name:'الأحماض العضوية في تغذية المجترات',file:'الفصل_الحادي_والثلاثون_الأحماض_العضوية_في_تغذية_المجترات.html',keywords:'مجترات Ruminants كرش Rumen ميثان Methane أبقار أغنام ماعز SARA حموضة'},
+];
+
+let found = [];
+allChapters.forEach(function(ch) {
+if (ch.name.toLowerCase().includes(q) || ch.keywords.toLowerCase().includes(q)) {
+found.push(ch);
+}
+});
+
+if (found.length === 0) {
+results.innerHTML = '<div style="background:#fef2f2;padding:15px;border-radius:8px;color:#dc2626">لم يتم العثور على نتائج لـ "' + q + '"</div>';
+} else {
+let html = '<div style="background:#f0fdf4;padding:15px;border-radius:8px"><strong>' + found.length + '</strong> نتيجة للبحث عن "<strong>' + q + '</strong>":<br><br>';
+found.forEach(function(ch) {
+html += '📄 <a href="' + ch.file + '" style="color:#2563eb;text-decoration:none">الفصل ' + ch.num + ': ' + ch.name + '</a><br>';
+});
+html += '</div>';
+results.innerHTML = html;
+}
+}
+
+// Make master reference rows clickable - open DOI in new tab
+document.addEventListener('DOMContentLoaded', function() {
+  var masterRefTable = document.getElementById('master-ref-table');
+  if (masterRefTable) {
+    masterRefTable.addEventListener('click', function(e) {
+      var row = e.target.closest('tr');
+      if (!row || row.querySelector('th')) return;
+      var link = row.querySelector('td:last-child a');
+      if (link && link.href) {
+        window.open(link.href, '_blank');
+      }
+    });
+  }
+  // Make tables index rows clickable - navigate to chapter
+  var tablesTable = document.getElementById('tables-index-table');
+  if (tablesTable) {
+    tablesTable.addEventListener('click', function(e) {
+      var row = e.target.closest('tr');
+      if (!row || row.querySelector('th')) return;
+      var link = row.querySelector('td:nth-child(3) a');
+      if (link && link.href) {
+        window.location.href = link.href;
+      }
+    });
+  }
+});
+</script>
+</body>
+</html>
